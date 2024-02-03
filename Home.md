@@ -1,10 +1,15 @@
 # Construction Notes
 
+## Materials
+
+- You can use furniture grade PVC from https://formufit.com/, and it will save you the painting step if you match it to the PLA color of your liking. If you do, make sure to update the inner tube dimensions on the model.
+- If you don't have a printer, you can use a service like https://craftcloud3d.com/
+- The spikes are used where $20 from Amazon. You can use much less expensive ones from AliExpress.
+
 ## 3d Printed Parts
 
 - Takes about 48 hours to print parts for two speakers in my Prusa Mini+ with input shaper enabled.
 - Used Hatchbox PLA Pro Plus. Tried PETG but I did not like how the parts came out.
-- If you don't have a printer, you can use a service like https://craftcloud3d.com/
 
 
 ### Top Connector
@@ -25,5 +30,15 @@ This part did not fit on the print plate, so I had to handy "Cut" tool on PrusaS
 1. Glue leg tubes to bottom part.
 1. Fill leg tubes with sand.
 1. Glue top connector to leg tubes.
+
+## Painting
+
+- After glue dries, give the stands a good sanding using 150 grit paper.
+- Clean with acetone
+- Apply the primer and let it dry. I used 
+  - Rust-Oleum 334017 Painter's Touch 2X Ultra Cover Spray Primer, 12 oz, Flat Gray
+  - Rust-Oleum 334097 Painter's Touch 2X Ultra Cover Spray Paint, 12 oz, Semi-Gloss Black
+- Apply two coats of the color of your choice.
+
 
 
