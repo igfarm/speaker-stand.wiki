@@ -24,6 +24,8 @@ This part did not fit on the print plate, so I had to handy "Cut" tool on PrusaS
 ## Assembly
 
 1. Make sure you clean up the threads at the top and bottom.
+1. Dry test fit all the parts.
+1. Glue the top connector.
 1. Sand the PVC pipe inside surface to epoxy adheres to it. 
 1. Clean parts with acetone before gluing.
 1. Glue bottom connector and tubes fist and let the glue settle.
