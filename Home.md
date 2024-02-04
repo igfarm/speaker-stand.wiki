@@ -45,8 +45,7 @@ This part did not fit on the print plate, so I had to handy "Cut" tool on PrusaS
 
 ## Price
 
-<google-sheets-html-origin style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
-
+Price for a pair of these stands ranges from $90 to $190 depending on choices.
 
 Parts | On The Cheap | Buy 3D Parts | Formufit PVC
 -- | -- | -- | --
@@ -61,4 +60,3 @@ Paint | $14 | $14 |  
   |   |   |  
 Total | $90 | $177 | $185
 
-</google-sheets-html-origin>
