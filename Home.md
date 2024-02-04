@@ -4,8 +4,8 @@
 
 - Example were created for 1" Charlotte Pipe available at [Home Depot](https://www.homedepot.com/p/Charlotte-Pipe-1-in-x-10-ft-PVC-Schedule-40-Tubing-DWV-Pipe-PVC040100600RS/100348473)
 - You can use furniture grade PVC from [Formufit](https://formufit.com/), and it will save you the painting step if you match it to the PLA color of your liking. If you do, make sure to update the inner tube dimensions on the model.
-- If you don't have a printer, you can use a service like https://craftcloud3d.com/
-- The spikes are used where $20 from Amazon. You can use much less expensive ones from AliExpress.
+- If you don't have a 3D printer, you can use a service like https://craftcloud3d.com/
+- The spikes are used where $20 from Amazon. You can use less expensive ones from AliExpress. If you do you will need to update the thread patten at the bottom of the stands.
 
 ## 3d Printed Parts
 
@@ -15,7 +15,8 @@
 
 ### Top Connector
 
-This part did not fit on the print plate, so I had to handy "Cut" tool on PrusaSlicer and added a hexagonal plug connector. 
+This part did not fit on my printer's print plate, so I had to handy "Cut" tool on PrusaSlicer and added a hexagonal plug connector. 
+
 <img width="470" alt="Screenshot 2024-02-03 at 4 53 07 PM" src="https://github.com/igfarm/speaker-stand/assets/8647701/20ac5bdc-44f0-40b9-969a-4258c1972bc7">
 
 ### Bottom Connector
@@ -39,9 +40,9 @@ This part did not fit on the print plate, so I had to handy "Cut" tool on PrusaS
 - After glue dries, give the stands a good sanding using 150 grit paper.
 - Clean with acetone
 - Apply the primer and let it dry. I used 
-  - Rust-Oleum 334017 Painter's Touch 2X Ultra Cover Spray Primer, 12 oz, Flat Gray
-  - Rust-Oleum 334097 Painter's Touch 2X Ultra Cover Spray Paint, 12 oz, Semi-Gloss Black
+  - Rust-Oleum 334017 Painter's Touch 2X Ultra Cover Spray Primer, 12 oz, Flat Gray.
 - Apply two coats of the color of your choice.
+  - Rust-Oleum 334097 Painter's Touch 2X Ultra Cover Spray Paint, 12 oz, Semi-Gloss Black.
 
 
 ## Price
