@@ -43,4 +43,20 @@ This part did not fit on the print plate, so I had to handy "Cut" tool on PrusaS
 - Apply two coats of the color of your choice.
 
 
+## Price
 
+<google-sheets-html-origin style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
+Parts | On The Cheap | Buy 3D Parts | Formufit PVC
+-- | -- | -- | --
+PVC Pipe | $18 | $18 | $40
+Spikes | $5 | $40 | $40
+Steel Balls | $8 | $8 | $8
+Hardware | $5 | $5 | $5
+Expoy Glue | $12 | $12 | $12
+PLA | $28 |   |  
+3D Parts |   | $80 | $80
+Paint | $14 | $14 |  
+  |   |   |  
+Total | $90 | $177 | $185
+
+</google-sheets-html-origin>
