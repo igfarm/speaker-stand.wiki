@@ -2,7 +2,8 @@
 
 ## Materials
 
-- You can use furniture grade PVC from https://formufit.com/, and it will save you the painting step if you match it to the PLA color of your liking. If you do, make sure to update the inner tube dimensions on the model.
+- Example were created for 1" Charlotte Pipe available at [Home Depot](https://www.homedepot.com/p/Charlotte-Pipe-1-in-x-10-ft-PVC-Schedule-40-Tubing-DWV-Pipe-PVC040100600RS/100348473)
+- You can use furniture grade PVC from [Formufit](https://formufit.com/), and it will save you the painting step if you match it to the PLA color of your liking. If you do, make sure to update the inner tube dimensions on the model.
 - If you don't have a printer, you can use a service like https://craftcloud3d.com/
 - The spikes are used where $20 from Amazon. You can use much less expensive ones from AliExpress.
 
